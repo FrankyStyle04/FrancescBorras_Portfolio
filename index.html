@@ -7,26 +7,15 @@
 <meta name="description" content="Portfolio of Francesc Borràs Lleida, Game & Level Designer based in Barcelona. Denshattack!, Lyra, Tumble Up, Chrono Fish and design documentation.">
 <meta name="theme-color" content="#0F1316">
 
-<!-- Social preview.
-     To change the thumbnail: drop a 1200x630 image in assets/img/ and swap the
-     filename in og:image and twitter:image below. The URL must stay absolute. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Francesc Borràs Lleida">
-<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Francesc Borràs Lleida - Game & Level Designer">
 <meta property="og:description" content="Level design and mechanics work across a published title and three personal projects, backed by data driven validation.">
 <meta property="og:url" content="https://frankystyle04.github.io/FrancescBorras_Portfolio/">
-<meta property="og:image" content="https://frankystyle04.github.io/FrancescBorras_Portfolio/assets/img/og-cover.jpg">
-<meta property="og:image:secure_url" content="https://frankystyle04.github.io/FrancescBorras_Portfolio/assets/img/og-cover.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Francesc Borràs Lleida, Game and Level Designer portfolio">
+<meta property="og:image" content="assets/img/lyra-key.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Francesc Borràs Lleida - Game & Level Designer">
 <meta name="twitter:description" content="Level design and mechanics work across a published title and three personal projects.">
-<meta name="twitter:image" content="https://frankystyle04.github.io/FrancescBorras_Portfolio/assets/img/og-cover.jpg">
-<meta name="twitter:image:alt" content="Francesc Borràs Lleida, Game and Level Designer portfolio">
+<meta name="twitter:image" content="assets/img/lyra-key.jpg">
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="canonical" href="https://frankystyle04.github.io/FrancescBorras_Portfolio/">
@@ -36,21 +25,77 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=36">
 
+<!-- Structured data: tells Google this site is about a specific person.
+     sameAs links the site to the same identity on LinkedIn, GitHub and itch.io. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Francesc Borràs Lleida",
-  "jobTitle": "Game Designer, Level Designer",
-  "url": "https://frankystyle04.github.io/FrancescBorras_Portfolio/",
-  "sameAs": [
-    "https://www.linkedin.com/in/francesc-borras-lleida-88ab5a254/",
-    "https://franky-style.itch.io",
-    "https://github.com/FrankyStyle04"
-  ],
-  "address": { "@type": "PostalAddress", "addressLocality": "Vilanova i la Geltrú", "addressRegion": "Barcelona", "addressCountry": "ES" }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#francesc",
+      "name": "Francesc Borràs Lleida",
+      "alternateName": ["Francesc Borras Lleida", "Franky"],
+      "givenName": "Francesc",
+      "familyName": "Borràs Lleida",
+      "jobTitle": "Game Designer, Level Designer",
+      "description": "Game and Level Designer based near Barcelona. Shipped Denshattack! on Steam, Xbox and PlayStation, and designed Lyra, winner of Best Thesis at ENTI DemoDay 2026.",
+      "url": "https://frankystyle04.github.io/FrancescBorras_Portfolio/",
+      "image": "https://frankystyle04.github.io/FrancescBorras_Portfolio/assets/about-photo.jpg",
+      "knowsLanguage": ["ca", "es", "en"],
+      "knowsAbout": [
+        "Game Design",
+        "Level Design",
+        "Unreal Engine 5",
+        "Unity",
+        "Gameplay Systems",
+        "Progression Balancing",
+        "Playtesting"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "ENTI-UB, Escola de Noves Tecnologies Interactives",
+        "url": "https://enti.cat/"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Vilanova i la Geltrú",
+        "addressRegion": "Barcelona",
+        "addressCountry": "ES"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/francesc-borras-lleida-88ab5a254/",
+        "https://franky-style.itch.io",
+        "https://github.com/FrankyStyle04"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#website",
+      "url": "https://frankystyle04.github.io/FrancescBorras_Portfolio/",
+      "name": "Francesc Borràs Lleida - Game & Level Designer",
+      "description": "Portfolio of Francesc Borràs Lleida, Game & Level Designer based in Barcelona.",
+      "inLanguage": "en",
+      "author": { "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#francesc" },
+      "publisher": { "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#francesc" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#profilepage",
+      "url": "https://frankystyle04.github.io/FrancescBorras_Portfolio/",
+      "name": "Francesc Borràs Lleida - Game & Level Designer",
+      "isPartOf": { "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#website" },
+      "about": { "@id": "https://frankystyle04.github.io/FrancescBorras_Portfolio/#francesc" }
+    }
+  ]
 }
 </script>
+
+<!-- Google Search Console verification.
+     Paste the meta tag Search Console gives you on the line below, then
+     verify at search.google.com/search-console
+<meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE">
+-->
 <script>
 (function(){
   try {
