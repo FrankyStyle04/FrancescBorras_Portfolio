@@ -15,8 +15,8 @@
 <link rel="canonical" href="https://frankystyle04.github.io/FrancescBorras_Portfolio/proyectos/tumble-up.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=36">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Titan+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css?v=48">
 <script>
 (function(){
   try {
@@ -26,7 +26,7 @@
 })();
 </script>
 </head>
-<body class="page-enter has-hero">
+<body class="page-enter has-hero page-tumble">
 
 <nav class="site-nav" aria-label="Main navigation">
   <div class="wrap">
@@ -82,6 +82,8 @@
       <source src="../assets/video/tumbleup-bg.mp4" type="video/mp4">
     </video>
     <div class="title-veil" aria-hidden="true"></div>
+    <img class="ele-float tumble-dino" src="../assets/img/char-dino.png" alt="" aria-hidden="true">
+    <img class="ele-float tumble-horse" src="../assets/img/char-horse.png" alt="" aria-hidden="true">
     <div class="title-inner">
       <img class="game-logo" src="../assets/img/logo-tumbleup.png" alt="Tumble Up logo"
            onerror="this.replaceWith(Object.assign(document.createElement('h1'),{className:'logo-fallback',textContent:'Tumble Up'}))">
@@ -94,7 +96,7 @@
     </div>
   </section>
 
-  <section class="project-hero project-hero-v2" style="--proj-accent:#243447;">
+  <section class="project-hero project-hero-v2" style="--proj-accent:#0B4F6C;">
     <div class="wrap-wide">
       <div class="ph-grid">
         <div class="ph-mascot">
@@ -110,7 +112,7 @@
                   <h3 class="task-heading" data-i18n="common.task_overview">Task Overview</h3>
                   <ul class="task-list">
                       <li data-i18n="tumble.task1">Designed <strong>4 minigames and 8 maps</strong> around a shared match structure.</li>
-                      <li data-i18n="tumble.task2">Tuned <strong>match loops of 2 to 7 minigames</strong> as the real unit of design.</li>
+                      <li data-i18n="tumble.task2">Tuned <strong>match loops of 2 to 7 minigames</strong> as the unit of design.</li>
                       <li data-i18n="tumble.task3">Ran the project as <strong>SCRUM master</strong>: sprints, dailies and tracking.</li>
                       <li data-i18n="tumble.task4">Validated group pacing through repeated <strong>local playtest sessions</strong>.</li>
                   </ul>
@@ -128,7 +130,7 @@
     </div>
   </section>
 
-  <section class="trailer-gallery" style="--proj-accent:#243447;">
+  <section class="trailer-gallery" style="--proj-accent:#0B4F6C;">
     <div class="wrap-wide">
       <div class="tg-grid">
         <div class="tg-trailer">
@@ -164,21 +166,50 @@
     </div>
   </section>
 
+  <section class="tumble-games">
+    <div class="wrap-wide">
+      <h2 class="game-plate" data-i18n="tumble.games_title">Four different minigames</h2>
+      <ul class="tumble-cards">
+        <li class="tumble-card">
+          <span class="tumble-tag" aria-hidden="true">P1</span>
+          <img src="../assets/img/tumbleup-football.webp" alt="" loading="lazy">
+          <h3>Football</h3>
+          <p data-i18n="tumble.game1_body">Push the ball into the rival goal.</p>
+        </li>
+        <li class="tumble-card">
+          <span class="tumble-tag" aria-hidden="true">P2</span>
+          <img src="../assets/img/tumbleup-king.webp" alt="" loading="lazy">
+          <h3>King of the Hill</h3>
+          <p data-i18n="tumble.game2_body">Stay on the platform while everything tries to knock you off.</p>
+        </li>
+        <li class="tumble-card">
+          <span class="tumble-tag" aria-hidden="true">P3</span>
+          <img src="../assets/img/tumbleup-items.webp" alt="" loading="lazy">
+          <h3>Item Collector</h3>
+          <p data-i18n="tumble.game3_body">Collect more items than the other duo.</p>
+        </li>
+        <li class="tumble-card">
+          <span class="tumble-tag" aria-hidden="true">P4</span>
+          <img src="../assets/img/tumbleup-potato.webp" alt="" loading="lazy">
+          <h3>Hot Potato</h3>
+          <p data-i18n="tumble.game4_body">Pass the bomb before the time runs out, or explode.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="contributions">
-    <video class="contrib-bg" autoplay muted loop playsinline preload="none" aria-hidden="true">
-      <source src="../assets/video/tumbleup-bg.mp4" type="video/mp4">
-    </video>
-    <div class="contrib-veil" aria-hidden="true"></div>
+    <img class="ele-bg" src="../assets/img/tumbleup-beach.webp" alt="" aria-hidden="true" loading="lazy">
+    <div class="ele-veil" aria-hidden="true"></div>
 
     <div class="wrap contrib-grid">
       <div class="contrib-text">
       <h2 data-i18n="common.contribs_title">My Contributions</h2>
-      <p data-i18n="tumble.contrib_intro">A party game lives or dies on the rhythm between matches, not inside a single one. I carried both the design of that rhythm and the team structure that made it possible to test.</p>
 
       <ul class="contribution-list">
         <li>
           <span class="lead" data-i18n="tumble.contrib1_lead">Match loop design</span>
-          <span data-i18n="tumble.contrib1_body">Treated <strong>loops of 2 to 7 minigames</strong> as the real unit of design, so a session builds rivalry instead of ending before it starts.</span>
+          <span data-i18n="tumble.contrib1_body">Designed around <strong>loops of 2 to 7 minigames</strong>, so each session has time to build rivalry.</span>
         </li>
         <li>
           <span class="lead" data-i18n="tumble.contrib2_lead">Minigame design</span>
@@ -198,17 +229,29 @@
         </li>
       </ul>
 
-      </div>
-
-      <h2 data-i18n="common.learned_title">What I learned</h2>
-      <p data-i18n="tumble.learned_body">Designing for group fun is different from designing for a solo player: success is not whether the minigame works, it is whether the whole session leaves people wanting one more round. I also learned the limits of carrying design and production at once, since design iteration was what suffered in the heaviest production weeks.</p>
+      <h2 class="learned-title" data-i18n="common.learned_title">What I learned</h2>
+      <p data-i18n="tumble.learned_body">A group game succeeds when the whole session leaves people wanting one more round. I also learned the limits of carrying design and production at once: design iteration suffered in the heaviest production weeks.</p>
 
       <div class="case-cta">
         <a class="btn btn-solid" href="https://franky-style.itch.io/tumble-up" target="_blank" rel="noopener" data-i18n="tumble.btn_itch">Play on itch.io</a>
         <a class="btn btn-outline" href="../index.html#experience" data-i18n="common.btn_more_projects">More projects</a>
       </div>
+      </div>
+
+      <div class="ele-photos">
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/tumbleup-factory.webp"
+                data-caption="Tumble Up Hot Potato on the factory map.">
+          <img src="../assets/img/tumbleup-factory.webp" alt="Tumble Up Hot Potato on the factory map." loading="lazy">
+        </button>
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/tumbleup-space.webp"
+                data-caption="Tumble Up Football on the space map.">
+          <img src="../assets/img/tumbleup-space.webp" alt="Tumble Up Football on the space map." loading="lazy">
+        </button>
+        <img class="ele-peek" src="../assets/img/char-dino.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
     </div>
-</div>
   </section>
 </main>
 
@@ -225,6 +268,7 @@
     <div>
       <h5 data-i18n="common.footer_projects">Latest Projects</h5>
       <ul>
+        <li><a href="eleons.html">Eleons</a></li>
         <li><a href="denshattack.html">Denshattack!</a></li>
         <li><a href="lyra.html">Lyra</a></li>
         <li><a href="tumble-up.html">Tumble Up</a></li>
@@ -275,7 +319,7 @@
   </figure>
 </div>
 
-<script src="../js/i18n.js"></script>
-<script src="../js/main.js"></script>
+<script src="../js/i18n.js?v=48"></script>
+<script src="../js/main.js?v=48"></script>
 </body>
 </html>

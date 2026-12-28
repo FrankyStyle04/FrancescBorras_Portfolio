@@ -15,8 +15,8 @@
 <link rel="canonical" href="https://frankystyle04.github.io/FrancescBorras_Portfolio/proyectos/chrono-fish.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=36">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Pixelify+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css?v=48">
 <script>
 (function(){
   try {
@@ -26,7 +26,7 @@
 })();
 </script>
 </head>
-<body class="page-enter has-hero">
+<body class="page-enter has-hero page-chrono">
 
 <nav class="site-nav" aria-label="Main navigation">
   <div class="wrap">
@@ -82,9 +82,11 @@
       <source src="../assets/video/chronofish-bg.mp4" type="video/mp4">
     </video>
     <div class="title-veil" aria-hidden="true"></div>
+    <img class="ele-float ele-float-left" src="../assets/img/char-fish.png" alt="" aria-hidden="true">
+    <img class="ele-float chrono-snake" src="../assets/img/char-kukulkan.png" alt="" aria-hidden="true">
     <div class="title-inner">
-      <img class="game-logo" src="../assets/img/logo-chronofish.png" alt="Chrono Fish logo"
-           onerror="this.replaceWith(Object.assign(document.createElement('h1'),{className:'logo-fallback',textContent:'Chrono Fish'}))">
+      <div class="chrono-banner"><img class="game-logo" src="../assets/img/logo-chronofish.png" alt="Chrono Fish logo"
+           onerror="this.replaceWith(Object.assign(document.createElement('h1'),{className:'logo-fallback',textContent:'Chrono Fish'}))"></div>
       <p class="title-tagline" data-i18n="chrono.tagline">A time-travelling fish who can only parry.</p>
       <div class="store-links">
           <a class="store-link" href="https://franky-style.itch.io/chrono-fish" target="_blank" rel="noopener" aria-label="itch.io">
@@ -94,11 +96,11 @@
     </div>
   </section>
 
-  <section class="project-hero project-hero-v2" style="--proj-accent:#2E241C;">
+  <section class="project-hero project-hero-v2" style="--proj-accent:#2B2038;">
     <div class="wrap-wide">
       <div class="ph-grid">
         <div class="ph-mascot">
-          <img src="../assets/img/char-kukulkan.png" alt="Kukulkan boss mascot" loading="lazy">
+          <img src="../assets/img/char-chrono.png" alt="Chrono Fish, the protagonist" loading="lazy">
         </div>
         <div class="ph-intro">
           <h1>Chrono Fish</h1>
@@ -128,7 +130,7 @@
     </div>
   </section>
 
-  <section class="trailer-gallery" style="--proj-accent:#2E241C;">
+  <section class="trailer-gallery" style="--proj-accent:#2B2038;">
     <div class="wrap-wide">
       <div class="tg-grid">
         <div class="tg-trailer">
@@ -164,25 +166,52 @@
     </div>
   </section>
 
+  <section class="chrono-temple">
+    <img class="ele-bg" src="../assets/img/chronofish-chamber.webp" alt="" aria-hidden="true" loading="lazy">
+    <div class="ele-veil" aria-hidden="true"></div>
+    <div class="wrap-wide">
+      <h2 class="game-plate" data-i18n="chrono.temple_title">Three ways to beat the temple</h2>
+      <p class="game-lede" data-i18n="chrono.temple_lede">The ocean is in ruins, and a fish who can't attack is sent to defeat the ancient gods behind it.</p>
+      <ul class="chrono-cards">
+        <li class="chrono-card">
+          <img class="chrono-sprite" src="https://img.itch.zone/aW1nLzE1NzE4OTIyLmdpZg==/original/m6MO8w.gif" alt="" aria-hidden="true" loading="lazy">
+          <img class="chrono-card-shot" src="../assets/img/chronofish-boss.webp" alt="" loading="lazy">
+          <h3 data-i18n="chrono.temple1_title">Defeat Kukulkan</h3>
+          <p data-i18n="chrono.temple1_body">Clear the temple room by room, reach the chamber and destroy the feathered snake's power gem.</p>
+        </li>
+        <li class="chrono-card">
+          <img class="chrono-sprite" src="https://img.itch.zone/aW1nLzE1NzE4Mzc5LmdpZg==/original/PF3KGg.gif" alt="" aria-hidden="true" loading="lazy">
+          <img class="chrono-card-shot" src="../assets/img/chronofish-timer.webp" alt="" loading="lazy">
+          <h3 data-i18n="chrono.temple2_title">Be the fastest</h3>
+          <p data-i18n="chrono.temple2_body">The timer runs from the start of the level until the boss falls.</p>
+        </li>
+        <li class="chrono-card">
+          <img class="chrono-sprite" src="https://img.itch.zone/aW1nLzE1NzE4OTg3LmdpZg==/original/uHS%2B%2FJ.gif" alt="" aria-hidden="true" loading="lazy">
+          <img class="chrono-card-shot" src="../assets/img/chronofish-parry.webp" alt="" loading="lazy">
+          <h3 data-i18n="chrono.temple3_title">Less is more</h3>
+          <p data-i18n="chrono.temple3_body">The fewer parries you use, the better the run.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="contributions">
-    <video class="contrib-bg" autoplay muted loop playsinline preload="none" aria-hidden="true">
-      <source src="../assets/video/chronofish-bg.mp4" type="video/mp4">
-    </video>
-    <div class="contrib-veil" aria-hidden="true"></div>
+    <img class="ele-bg" src="https://img.itch.zone/aW1nLzE1NzE4MDc1LnBuZw==/original/sXeaE3.png" alt="" aria-hidden="true" loading="lazy">
+    <div class="ele-veil" aria-hidden="true"></div>
 
     <div class="wrap contrib-grid">
       <div class="contrib-text">
       <h2 data-i18n="common.contribs_title">My Contributions</h2>
-      <p data-i18n="chrono.contrib_intro">Removing the attack button forces all the challenge into timing and enemy reading. Every room had to be honestly beatable with dodge and parry alone, which left nowhere for sloppy design to hide.</p>
+      <p data-i18n="chrono.contrib_intro">Removing the attack button puts all the challenge into timing and enemy reading.</p>
 
       <ul class="contribution-list">
         <li>
           <span class="lead" data-i18n="chrono.contrib1_lead">Level metrics for procedural generation</span>
-          <span data-i18n="chrono.contrib1_body">Defined enemy approach distances, parry windows and threat density per room, then drove the temple's procedural maps from those metrics instead of purely aesthetic rules.</span>
+          <span data-i18n="chrono.contrib1_body">Defined enemy approach distances, parry windows and threat density per room, then drove the temple's procedural maps from those metrics.</span>
         </li>
         <li>
           <span class="lead" data-i18n="chrono.contrib2_lead">Parry timing</span>
-          <span data-i18n="chrono.contrib2_body">Iterated the parry window against enemy attack timings until failing felt like a late decision by the player, not an unfair imposition by the system.</span>
+          <span data-i18n="chrono.contrib2_body">Iterated the parry window against enemy attack timings until failing felt like a late decision by the player.</span>
         </li>
         <li>
           <span class="lead" data-i18n="chrono.contrib3_lead">Encounter design</span>
@@ -190,21 +219,33 @@
         </li>
         <li>
           <span class="lead" data-i18n="chrono.contrib4_lead">Scoring balance</span>
-          <span data-i18n="chrono.contrib4_body">Tuned the score to reward cleaner, less frequent parries, so the mechanic and the reward system tell the same story about mastery.</span>
+          <span data-i18n="chrono.contrib4_body">Tuned the score to reward cleaner, less frequent parries.</span>
         </li>
       </ul>
 
-      </div>
-
-      <h2 data-i18n="common.learned_title">What I learned</h2>
-      <p data-i18n="chrono.learned_body">Designing around a hard constraint demands a discipline a wide mechanics kit does not. It was also my first real procedural generation project, and badly defined level metrics show up much faster there than in a hand-crafted level, because the mistake repeats in every generated map.</p>
+      <h2 class="learned-title" data-i18n="common.learned_title">What I learned</h2>
+      <p data-i18n="chrono.learned_body">This was my first real procedural generation project. Badly defined level metrics show up much faster there than in a handcrafted level, because the mistake repeats in every generated map.</p>
 
       <div class="case-cta">
         <a class="btn btn-solid" href="https://franky-style.itch.io/chrono-fish" target="_blank" rel="noopener" data-i18n="chrono.btn_itch">Play on itch.io</a>
         <a class="btn btn-outline" href="../index.html#experience" data-i18n="common.btn_more_projects">More projects</a>
       </div>
+      </div>
+
+      <div class="ele-photos">
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/chronofish-alert.webp"
+                data-caption="Chrono Fish gameplay: an enemy signals its attack before striking.">
+          <img src="../assets/img/chronofish-alert.webp" alt="Chrono Fish gameplay: an enemy signals its attack before striking." loading="lazy">
+        </button>
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/chronofish-crossfire.webp"
+                data-caption="Chrono Fish gameplay: parrying four projectiles at once.">
+          <img src="../assets/img/chronofish-crossfire.webp" alt="Chrono Fish gameplay: parrying four projectiles at once." loading="lazy">
+        </button>
+        <img class="chrono-sprite chrono-peek" src="https://img.itch.zone/aW1nLzE1NzE4OTg3LmdpZg==/original/uHS%2B%2FJ.gif" alt="" aria-hidden="true" loading="lazy">
+      </div>
     </div>
-</div>
   </section>
 </main>
 
@@ -221,6 +262,7 @@
     <div>
       <h5 data-i18n="common.footer_projects">Latest Projects</h5>
       <ul>
+        <li><a href="eleons.html">Eleons</a></li>
         <li><a href="denshattack.html">Denshattack!</a></li>
         <li><a href="lyra.html">Lyra</a></li>
         <li><a href="tumble-up.html">Tumble Up</a></li>
@@ -271,7 +313,7 @@
   </figure>
 </div>
 
-<script src="../js/i18n.js"></script>
-<script src="../js/main.js"></script>
+<script src="../js/i18n.js?v=48"></script>
+<script src="../js/main.js?v=48"></script>
 </body>
 </html>

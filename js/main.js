@@ -311,6 +311,28 @@
   observer.observe(section);
 })();
 
+/* ---------------------------------------------------------
+   Clips marked data-play-visible load and play only while
+   they are on screen; reduced motion keeps the poster.
+   --------------------------------------------------------- */
+(function () {
+  "use strict";
+
+  var clips = document.querySelectorAll("video[data-play-visible]");
+  if (!clips.length || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) { entry.target.pause(); return; }
+      var p = entry.target.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+  }, { threshold: 0.25 });
+
+  clips.forEach(function (clip) { observer.observe(clip); });
+})();
+
 /* Language toggle */
 (function () {
   var langBtn = document.getElementById('lang-toggle');
@@ -727,4 +749,128 @@
       })
       .then(function () { sendBtn.disabled = false; });
   });
+})();
+
+/* ---------------------------------------------------------
+   Home: movement tied to the scroll. One rAF-throttled pass
+   reads positions, then writes CSS variables; the look of it
+   all lives in the HOME block of style.css.
+   --------------------------------------------------------- */
+(function () {
+  "use strict";
+
+  if (!document.body.classList.contains("home")) return;
+
+  function all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function clamp(v) { return Math.max(0, Math.min(1, v)); }
+
+  /* Underline the nav link of the section on screen */
+  var links = all('.nav-link[href^="#"]');
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var id = entry.target.id || "top";
+      links.forEach(function (a) { a.classList.toggle("is-current", a.getAttribute("href") === "#" + id); });
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  all(".hero-video-wrap, main > section[id]").forEach(function (s) { spy.observe(s); });
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.body.classList.add("anim");
+
+  var ruleObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) { if (entry.isIntersecting) entry.target.classList.add("is-visible"); });
+  });
+  all(".rule").forEach(function (r) { ruleObs.observe(r); });
+
+  /* Wrap each word of the About text. Changing language rewrites the
+     paragraphs, so it runs again after every applyI18n. */
+  var about = document.querySelector(".about-text");
+  var words = [];
+  function splitWords() {
+    all("p:not(.about-question)", about).forEach(function (p) {
+      if (p.querySelector(".w")) return;
+      var walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function (node) {
+        var frag = document.createDocumentFragment();
+        node.textContent.split(/(\s+)/).forEach(function (part) {
+          if (!part.trim()) { frag.appendChild(document.createTextNode(part)); return; }
+          var span = document.createElement("span");
+          span.className = "w";
+          span.textContent = part;
+          frag.appendChild(span);
+        });
+        node.replaceWith(frag);
+      });
+    });
+    words = all(".w", about);
+  }
+  splitWords();
+  var translate = window.applyI18n;
+  if (translate) {
+    window.applyI18n = function (lang) { translate(lang); splitWords(); update(); };
+  }
+
+  var hero = document.querySelector(".hero-video-wrap");
+  var timelines = all(".timeline");
+  var dots = all(".timeline-dot");
+  var entries = all(".timeline-entry");
+  var drifting = all(".timeline-entry .game-card, .about-photo");
+  var glow = document.querySelector(".exp-glow");
+  var mail = document.querySelector(".footer-mail");
+  var marquee = document.querySelector(".tools-track");
+  var lastY = window.scrollY;
+  var ticking = false, settle;
+
+  function rect(el) { return el.getBoundingClientRect(); }
+
+  function update() {
+    ticking = false;
+    var vh = window.innerHeight;
+
+    /* read */
+    var heroR = rect(hero), mailR = rect(mail);
+    var lineR = timelines.map(rect), dotR = dots.map(rect), entryR = entries.map(rect), driftR = drifting.map(rect);
+    var firstW = words.length ? rect(words[0]).top : 0;
+    var lastW = words.length ? rect(words[words.length - 1]).bottom : 0;
+
+    /* write */
+    hero.style.setProperty("--p", clamp(-heroR.top / heroR.height).toFixed(4));
+    mail.style.setProperty("--p", clamp((vh - mailR.top) / (vh * 0.5)).toFixed(4));
+    timelines.forEach(function (t, i) {
+      t.style.setProperty("--p", clamp((vh * 0.6 - lineR[i].top) / lineR[i].height).toFixed(4));
+    });
+    dots.forEach(function (d, i) { d.classList.toggle("is-reached", dotR[i].top < vh * 0.6); });
+    drifting.forEach(function (d, i) {
+      var c = (driftR[i].top + driftR[i].height / 2 - vh / 2) / vh;
+      if (Math.abs(c) < 1.2) d.style.setProperty("--y", Math.max(-1, Math.min(1, c)).toFixed(3));
+    });
+
+    /* the first word lights at 85% of the screen, the last one at 60% */
+    var lit = clamp((vh * 0.85 - firstW) / (lastW - firstW + vh * 0.25)) * words.length;
+    words.forEach(function (w, i) { w.classList.toggle("is-lit", i < lit); });
+
+    var near = null, best = vh * 0.6;
+    entryR.forEach(function (r, i) {
+      var d = Math.abs(r.top + r.height / 2 - vh / 2);
+      if (d < best) { best = d; near = entries[i]; }
+    });
+    glow.style.setProperty("--glow", near ? near.getAttribute("data-glow") : "transparent");
+  }
+
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+
+    /* the tools run faster while the page moves */
+    var run = marquee && marquee.getAnimations && marquee.getAnimations()[0];
+    if (run) {
+      run.playbackRate = 1 + Math.min(5, Math.abs(window.scrollY - lastY) / 14);
+      clearTimeout(settle);
+      settle = setTimeout(function () { run.playbackRate = 1; }, 160);
+    }
+    lastY = window.scrollY;
+  }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
 })();

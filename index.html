@@ -22,8 +22,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=36">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=48">
 
 <!-- Structured data: tells Google this site is about a specific person.
      sameAs links the site to the same identity on LinkedIn, GitHub and itch.io. -->
@@ -107,7 +107,7 @@
 })();
 </script>
 </head>
-<body class="page-enter has-hero">
+<body class="page-enter has-hero home">
 
 <nav class="site-nav" aria-label="Main navigation">
   <div class="wrap">
@@ -171,7 +171,7 @@
     <div class="video-fallback" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <h1>Francesc Borràs</h1>
+      <h1><span class="hn"><span>Francesc</span></span> <span class="hn"><span>Borràs</span></span></h1>
       <p class="hero-role" data-i18n="home.hero_role">Game <span class="pipe">|</span> Level Designer</p>
       <div class="hero-cta">
         <a href="#experience" class="btn btn-solid" data-i18n="home.hero_cta_cases">View Case Studies</a>
@@ -226,7 +226,7 @@
         <span class="about-eyebrow" data-i18n="home.about_eyebrow">Game Developer specialized in Game Design</span>
         <h2 data-i18n="home.about_title">Hi! I'm Franky!</h2>
         <p data-i18n="home.about_p1">Specialized in <strong>gameplay systems</strong> and <strong>level design</strong>. I work in both <strong>Unreal Engine</strong> and <strong>Unity</strong>, and I have shipped a title published on <strong>Steam, Xbox and PlayStation</strong> alongside personal projects taken from concept to a validated build.</p>
-        <p data-i18n="home.about_p2">What I care about is the work that makes a game feel right: pacing, balancing and the small details that decide whether someone stays ten minutes or ten hours. I document mechanics before building them, and I validate them with real players instead of intuition.</p>
+        <p data-i18n="home.about_p2">I care about what makes a game feel right: pacing, balancing and the small details. I document mechanics before building them and validate them with real players.</p>
         <p data-i18n="home.about_p3">Right now I am based near <strong>Barcelona</strong> and looking for my <strong>first full-time role</strong> in the industry.</p>
 
         <p class="about-question" data-i18n="home.about_question">Are you interested in my work?</p>
@@ -247,22 +247,54 @@
 
   <!-- EXPERIENCE -->
   <section id="experience">
+    <div class="exp-glow" aria-hidden="true"></div>
     <div class="wrap">
       <h2 class="section-title reveal" data-i18n="home.exp_title">My Experience</h2>
-      <p class="section-lede reveal" style="max-width:none;" data-i18n="home.exp_lede">A published commercial title, and personal and university projects taken all the way from concept to a validated build.</p>
+      <p class="section-lede reveal" style="max-width:none;" data-i18n="home.exp_lede">A published commercial title, plus personal and university projects.</p>
 
       <div class="timeline-block">
         <div class="timeline-heading reveal">
           <h3 data-i18n="home.exp_pro_heading">Professional Work</h3>
         </div>
         <ol class="timeline">
-        <li class="timeline-entry reveal">
+        <li class="timeline-entry reveal" data-glow="#1FB6E8">
+          <span class="timeline-dot" aria-hidden="true"></span>
+
+          <div class="entry-text">
+            <h4>Eleons</h4>
+            <p class="entry-role" data-i18n="home.eleons_role">Game Systems Designer &amp; Gameplay Balancer</p>
+            <p class="entry-meta" data-i18n="home.eleons_meta">Eleon Co. / Roblox / 2026</p>
+            <p class="entry-summary" data-i18n="home.eleons_summary">Creature-collecting game (CCG) with turn-based battles on Roblox, in public beta since December 2026.</p>
+            <ul class="entry-tasks">
+              <li data-i18n="home.eleons_task1">Worked on <strong>game systems design</strong>.</li>
+              <li data-i18n="home.eleons_task2">Worked on <strong>gameplay balancing</strong>.</li>
+            </ul>
+            <a class="btn btn-solid" href="proyectos/eleons.html" data-i18n="common.btn_view_details">View Details</a>
+          </div>
+
+          <a class="game-card" href="proyectos/eleons.html">
+            <img src="assets/img/eleons-key.jpg" alt="Eleons key art with the starters Vinuki, Cascub and Scoraptor.">
+            <div class="overlay">
+              <div class="always-visible">
+                <h4>Eleons</h4>
+                <div class="studio">Eleon Co.</div>
+              </div>
+              <div class="hover-detail">
+                <p data-i18n="home.eleons_card_desc">Creature-collecting game (CCG) on Roblox.</p>
+                <p class="did" data-i18n="home.eleons_card_did">Game systems design and gameplay balancing.</p>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <li class="timeline-entry reveal" data-glow="#FFD000">
           <span class="timeline-dot" aria-hidden="true"></span>
 
           <div class="entry-text">
             <h4>Denshattack!</h4>
             <p class="entry-role" data-i18n="home.denshattack_role">QA &amp; Game Design Assistant</p>
             <p class="entry-meta" data-i18n="home.denshattack_meta">Undercoders / Published by Fireshine Games / 2025 - 2026</p>
+            <p class="entry-award" data-i18n="home.denshattack_award">Nominated for Best Independent Game at The Game Awards 2026</p>
             <p class="entry-summary" data-i18n="home.denshattack_summary">Arcade train-flipping platformer shipped on PC, Xbox and PlayStation. I worked as the bridge between design, programming and QA on a live production.</p>
             <ul class="entry-tasks">
               <li data-i18n="home.denshattack_task1">Balanced progression and economy across <strong>67 handcrafted levels</strong>.</li>
@@ -294,7 +326,7 @@
           <h3 data-i18n="home.exp_uni_heading">Personal &amp; University Projects</h3>
         </div>
         <ol class="timeline">
-        <li class="timeline-entry reveal">
+        <li class="timeline-entry reveal" data-glow="#2FC4B8">
           <span class="timeline-dot" aria-hidden="true"></span>
 
           <div class="entry-text">
@@ -325,7 +357,7 @@
           </a>
         </li>
 
-        <li class="timeline-entry reveal">
+        <li class="timeline-entry reveal" data-glow="#FF7A2F">
           <span class="timeline-dot" aria-hidden="true"></span>
 
           <div class="entry-text">
@@ -356,7 +388,7 @@
           </a>
         </li>
 
-        <li class="timeline-entry reveal">
+        <li class="timeline-entry reveal" data-glow="#A05CFF">
           <span class="timeline-dot" aria-hidden="true"></span>
 
           <div class="entry-text">
@@ -366,7 +398,7 @@
             <p class="entry-summary" data-i18n="home.chrono_summary">Pixel-art top-down roguelike with one hard constraint: the protagonist can only dodge and parry, never attack.</p>
             <ul class="entry-tasks">
               <li data-i18n="home.chrono_task1">Defined <strong>level metrics</strong> driving coherent procedural maps.</li>
-              <li data-i18n="home.chrono_task2">Tuned the <strong>parry window</strong> until failure felt fair, not unfair.</li>
+              <li data-i18n="home.chrono_task2">Tuned the <strong>parry window</strong> until failure felt fair.</li>
               <li data-i18n="home.chrono_task3">Balanced threat density so every room is beatable without attacking.</li>
             </ul>
             <a class="btn btn-solid" href="proyectos/chrono-fish.html" data-i18n="common.btn_view_details">View Details</a>
@@ -396,11 +428,11 @@
   <!-- OTHER PERSONAL / JAMS GAMES -->
   <section id="projects">
     <div class="wrap">
-      <h2 class="reveal" style="font-size:clamp(1.7rem,3.4vw,2.3rem); max-width:26ch;" data-i18n="home.jams_title">Other Personal / Jams Games</h2>
+      <h2 class="section-title reveal" data-i18n="home.jams_title">Other Personal / Jams Games</h2>
 
-      <div class="jams-grid" style="margin-top:2rem;">
+      <div class="jams-grid">
         <a class="game-card reveal" href="https://franky-style.itch.io/frost-climb" target="_blank" rel="noopener">
-          <img src="https://img.itch.zone/aW1nLzE5NzQ1NTYxLnBuZw==/original/4oBCyp.png" alt="Snowy climbing scene from Frost Climb.">
+          <div class="card-media"><img src="https://img.itch.zone/aW1nLzE5NzQ1NTYxLnBuZw==/original/4oBCyp.png" alt="Snowy climbing scene from Frost Climb."></div>
           <div class="overlay">
             <div class="always-visible">
               <h4>Frost Climb</h4>
@@ -418,7 +450,7 @@
         </a>
 
         <a class="game-card reveal" href="https://new-dawn-odyssey.itch.io/new-dawn-odyssey" target="_blank" rel="noopener">
-          <img src="https://img.itch.zone/aW1nLzE1Nzg5NTg3LnBuZw==/original/8kEaQc.png" alt="The two robots from New Dawn Odyssey exploring pixel-art caverns.">
+          <div class="card-media"><img src="https://img.itch.zone/aW1nLzE1Nzg5NTg3LnBuZw==/original/8kEaQc.png" alt="The two robots from New Dawn Odyssey exploring pixel-art caverns." style="object-fit:contain; padding:8%;"></div>
           <div class="overlay">
             <div class="always-visible">
               <h4>New Dawn Odyssey</h4>
@@ -436,7 +468,7 @@
         </a>
 
         <a class="game-card reveal" href="https://mc-13.itch.io/lias-echo" target="_blank" rel="noopener">
-          <img src="https://img.itch.zone/aW1nLzIxNDAwNzQyLnBuZw==/original/4E0oeI.png" alt="Lia, the protagonist of Lia's Echo, in a snowy mountain landscape.">
+          <div class="card-media"><img src="https://img.itch.zone/aW1nLzIxNDAwNzQyLnBuZw==/original/4E0oeI.png" alt="Lia, the protagonist of Lia's Echo, in a snowy mountain landscape."></div>
           <div class="overlay">
             <div class="always-visible">
               <h4>Lia's Echo</h4>
@@ -461,17 +493,15 @@
   <!-- DESIGN DOCS & ANALYSIS -->
   <section id="docs">
     <div class="wrap">
-      <h2 class="reveal" style="font-size:clamp(1.7rem,3.4vw,2.3rem); max-width:28ch;" data-i18n="home.docs_title">Design docs &amp; analysis</h2>
+      <h2 class="section-title reveal" data-i18n="home.docs_title">Design docs &amp; analysis</h2>
       <p class="section-lede reveal" style="max-width:none;" data-i18n="home.docs_lede">Selected write-ups, GDDs and post-mortems from the projects above. Click a card to download the PDF.</p>
 
-      <div class="docs-grid" style="margin-top:2rem;">
+      <div class="docs-grid">
 
         <a class="doc-card reveal" href="https://drive.google.com/file/d/1M2Ghn6mED202cWpdw2Jjqw_tzZUqSIzB/view?usp=sharing" target="_blank" rel="noopener" style="--stripe-rgb: 255, 107, 44;">
-          <div class="doc-image">
-            <img src="assets/img/lyra-key.jpg" alt="Lyra key art.">
-          </div>
+          <div class="doc-image card-media"><img src="assets/img/lyra-key.jpg" alt="Lyra key art."></div>
           <div class="doc-stripe">
-            <span class="doc-tag" data-i18n="home.doc1_tag">DESIGN THESIS</span>
+            <span class="doc-tag" data-i18n="home.doc1_tag">Design thesis</span>
             <h4 data-i18n="home.doc1_title">Lyra: Game &amp; Level Design Thesis</h4>
             <p data-i18n="home.doc1_desc">Read the full design and methodology behind Lyra, my thesis project.</p>
             <div class="doc-actions">
@@ -484,11 +514,9 @@
         </a>
 
         <a class="doc-card reveal" href="https://drive.google.com/file/d/1P4FWNS1GPp5Bqm4Y2bq_Ly_lKs9z6G9I/view?usp=sharing" target="_blank" rel="noopener" style="--stripe-rgb: 78, 197, 181;">
-          <div class="doc-image">
-            <img src="assets/img/lyra-key.jpg" alt="Lyra key art.">
-          </div>
+          <div class="doc-image card-media"><img src="assets/img/lyra-hero.jpg" alt="Puzzle platform next to the waterfall in Lyra."></div>
           <div class="doc-stripe">
-            <span class="doc-tag" data-i18n="home.doc2_tag">RESEARCH</span>
+            <span class="doc-tag" data-i18n="home.doc2_tag">Research</span>
             <h4 data-i18n="home.doc2_title">Lyra: Validating Visual Guidance via A/B Test</h4>
             <p data-i18n="home.doc2_desc">Read how I designed and validated a puzzle redesign with a real A/B test.</p>
             <div class="doc-actions">
@@ -501,11 +529,9 @@
         </a>
 
         <a class="doc-card reveal" href="proyectos/ai-pipeline.html" style="--stripe-rgb: 139, 126, 232;">
-          <div class="doc-image">
-            <img src="assets/img/ai-pipeline-diagram.png" alt="Diagram comparing traditional and co-creation pipelines.">
-          </div>
+          <div class="doc-image card-media"><img src="assets/img/ai-crystal-hero.jpg" alt="Crystal cave level from the AI pipeline study."></div>
           <div class="doc-stripe">
-            <span class="doc-tag" data-i18n="home.doc3_tag">RESEARCH</span>
+            <span class="doc-tag" data-i18n="home.doc3_tag">Research</span>
             <h4 data-i18n="home.doc3_title">AI-Assisted Design Pipeline</h4>
             <p data-i18n="home.doc3_desc">Read my comparative study on traditional vs. AI-assisted level design workflows.</p>
             <div class="doc-actions">
@@ -543,6 +569,7 @@
     <div>
       <h5 data-i18n="common.footer_projects">Latest Projects</h5>
       <ul>
+        <li><a href="proyectos/eleons.html">Eleons</a></li>
         <li><a href="proyectos/denshattack.html">Denshattack!</a></li>
         <li><a href="proyectos/lyra.html">Lyra</a></li>
         <li><a href="proyectos/tumble-up.html">Tumble Up</a></li>
@@ -584,7 +611,7 @@
   </div>
 </footer>
 
-<script src="js/i18n.js"></script>
-<script src="js/main.js"></script>
+<script src="js/i18n.js?v=48"></script>
+<script src="js/main.js?v=48"></script>
 </body>
 </html>

@@ -15,8 +15,8 @@
 <link rel="canonical" href="https://frankystyle04.github.io/FrancescBorras_Portfolio/proyectos/lyra.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=36">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css?v=48">
 <script>
 (function(){
   try {
@@ -26,7 +26,7 @@
 })();
 </script>
 </head>
-<body class="page-enter has-hero">
+<body class="page-enter has-hero page-lyra">
 
 <nav class="site-nav" aria-label="Main navigation">
   <div class="wrap">
@@ -82,10 +82,13 @@
       <source src="../assets/video/lyra-bg.mp4" type="video/mp4">
     </video>
     <div class="title-veil" aria-hidden="true"></div>
+    <img class="ele-float ele-float-left" src="../assets/img/char-mochi.png" alt="" aria-hidden="true">
+    <img class="ele-float ele-float-right" src="../assets/img/char-pochi.png" alt="" aria-hidden="true">
     <div class="title-inner">
       <img class="game-logo" src="../assets/img/logo-lyra.png" alt="Lyra logo"
            onerror="this.replaceWith(Object.assign(document.createElement('h1'),{className:'logo-fallback',textContent:'Lyra'}))">
       <p class="title-tagline" data-i18n="lyra.tagline">Solve puzzles alongside Mochi and Pochi.</p>
+      <p class="lyra-award"><span data-i18n="lyra.award_tag">Winner</span> · <strong data-i18n="lyra.award_cat">Best Thesis</strong> · ENTI DemoDay 2026</p>
       <div class="store-links">
           <a class="store-link" href="https://la-mapachanda-studio.itch.io/lyra" target="_blank" rel="noopener" aria-label="itch.io">
             <img src="https://cdn.simpleicons.org/itchdotio/0F1316" alt="" aria-hidden="true">
@@ -94,7 +97,7 @@
     </div>
   </section>
 
-  <section class="project-hero project-hero-v2" style="--proj-accent:#1E3742;">
+  <section class="project-hero project-hero-v2" style="--proj-accent:#0F4C66;">
     <div class="wrap-wide">
       <div class="ph-grid">
         <div class="ph-mascot">
@@ -128,7 +131,7 @@
     </div>
   </section>
 
-  <section class="trailer-gallery" style="--proj-accent:#1E3742;">
+  <section class="trailer-gallery" style="--proj-accent:#0F4C66;">
     <div class="wrap-wide">
       <div class="tg-grid">
         <div class="tg-trailer">
@@ -164,29 +167,65 @@
     </div>
   </section>
 
+  <section class="lyra-island">
+    <img class="ele-bg" src="../assets/img/lyra-island.webp" alt="" aria-hidden="true" loading="lazy">
+    <div class="ele-veil" aria-hidden="true"></div>
+    <div class="wrap-wide">
+      <h2 class="game-plate" data-i18n="lyra.island_title">Two dragons, one island</h2>
+      <ul class="lyra-dragons">
+        <li class="lyra-dragon lyra-fire">
+          <img src="../assets/img/char-pochi.png" alt="Pochi" loading="lazy">
+          <div>
+            <h3>Pochi</h3>
+            <span class="lyra-element" data-i18n="lyra.pochi_type">Fire dragon</span>
+            <p data-i18n="lyra.pochi_body">Curious and energetic. Burns wood and lights ancient torches.</p>
+          </div>
+        </li>
+        <li class="lyra-dragon lyra-water">
+          <img src="../assets/img/char-mochi.png" alt="Mochi" loading="lazy">
+          <div>
+            <h3>Mochi</h3>
+            <span class="lyra-element" data-i18n="lyra.mochi_type">Water dragon</span>
+            <p data-i18n="lyra.mochi_body">Sleepy and gentle. Grows bridges and fills pools with water.</p>
+          </div>
+        </li>
+      </ul>
+      <ul class="lyra-worlds">
+        <li class="lyra-world">
+          <img src="../assets/img/lyra-hills.webp" alt="" loading="lazy">
+          <h3>Sunlit Hills</h3>
+          <p data-i18n="lyra.hills_body">Green meadows and ancient ruins, where the dragons and their basics are introduced.</p>
+        </li>
+        <li class="lyra-world">
+          <img src="../assets/img/lyra-cave.webp" alt="" loading="lazy">
+          <h3>Crystal Cave</h3>
+          <p data-i18n="lyra.cave_body">Glowing crystals and abandoned mine carts, with water and fire puzzles up to a sealed gate.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="contributions">
-    <video class="contrib-bg" autoplay muted loop playsinline preload="none" aria-hidden="true">
-      <source src="../assets/video/lyra-bg.mp4" type="video/mp4">
-    </video>
-    <div class="contrib-veil" aria-hidden="true"></div>
+    <img class="ele-bg" src="../assets/img/lyra-06.jpg" alt="" aria-hidden="true" loading="lazy">
+    <div class="ele-veil" aria-hidden="true"></div>
 
     <div class="wrap contrib-grid">
       <div class="contrib-text">
       <h2 data-i18n="common.contribs_title">My Contributions</h2>
-      <p data-i18n="lyra.contrib_intro">Lyra was my thesis project, so I owned the mechanics, the levels, and the proof that both actually worked. The through line was refusing to trust my own intuition without data behind it.</p>
+      <p data-i18n="lyra.contrib_intro">Lyra was my thesis project: I owned the mechanics, the levels and their validation with player data.</p>
 
       <ul class="contribution-list">
         <li>
           <span class="lead" data-i18n="lyra.contrib1_lead">Pattern-Based Dictionary</span>
-          <span data-i18n="lyra.contrib1_body">Broke every mechanic into atomic interactions (fire shot, water shot, dragon throw) and catalogued the patterns they form when combined, so each room taught a specific combination rather than an isolated trick.</span>
+          <span data-i18n="lyra.contrib1_body">Broke every mechanic into atomic interactions (fire shot, water shot, dragon throw) and catalogued the patterns they form when combined, so each room taught a specific combination.</span>
         </li>
         <li>
           <span class="lead" data-i18n="lyra.contrib2_lead">EDPV level structure</span>
-          <span data-i18n="lyra.contrib2_body">Applied the <strong>Exposure, Demonstration, Practice, Validation</strong> model across three thematic zones, ordering difficulty and emotional pacing deliberately instead of by feel.</span>
+          <span data-i18n="lyra.contrib2_body">Applied the <strong>Exposure, Demonstration, Practice, Validation</strong> model across three thematic zones to order difficulty and emotional pacing.</span>
         </li>
         <li>
           <span class="lead" data-i18n="lyra.contrib3_lead">C++ telemetry pipeline</span>
-          <span data-i18n="lyra.contrib3_body">Instrumented Unreal Engine 5 to capture player position and actions as structured CSV, giving me real behaviour data instead of anecdotes.</span>
+          <span data-i18n="lyra.contrib3_body">Instrumented Unreal Engine 5 to capture player position and actions as structured CSV.</span>
         </li>
         <li>
           <span class="lead" data-i18n="lyra.contrib4_lead">Controlled A/B test</span>
@@ -194,7 +233,7 @@
         </li>
         <li>
           <span class="lead" data-i18n="lyra.contrib5_lead">Statistical analysis in Python</span>
-          <span data-i18n="lyra.contrib5_body">Ran Shapiro-Wilk, Student's t-test and Cohen's d, and reported a <strong>non-significant p-value alongside a large effect size</strong> rather than only the result that supported my hypothesis.</span>
+          <span data-i18n="lyra.contrib5_body">Ran Shapiro-Wilk, Student's t-test and Cohen's d, and reported a <strong>non-significant p-value alongside a large effect size</strong>.</span>
         </li>
         <li>
           <span class="lead" data-i18n="lyra.contrib6_lead">Measured outcome</span>
@@ -202,17 +241,29 @@
         </li>
       </ul>
 
-      </div>
-
-      <h2 data-i18n="common.learned_title">What I learned</h2>
-      <p data-i18n="lyra.learned_body">The most valuable part was not confirming my hypothesis. It was learning to separate what feels better from what is demonstrably better, and to communicate that grey area to a design team without inflating it or dismissing it.</p>
+      <h2 class="learned-title" data-i18n="common.learned_title">What I learned</h2>
+      <p data-i18n="lyra.learned_body">I learned to separate what feels better from what is demonstrably better, and to explain that grey area to a design team.</p>
 
       <div class="case-cta">
         <a class="btn btn-solid" href="https://la-mapachanda-studio.itch.io/lyra" target="_blank" rel="noopener" data-i18n="lyra.btn_itch">Play on itch.io</a>
         <a class="btn btn-outline" href="../index.html#experience" data-i18n="common.btn_more_projects">More projects</a>
       </div>
+      </div>
+
+      <div class="ele-photos">
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/lyra-gate.webp"
+                data-caption="Lyra gameplay: the sealed gate at the end of the hills and the tower beside it.">
+          <img src="../assets/img/lyra-gate.webp" alt="Lyra gameplay: the sealed gate at the end of the hills and the tower beside it." loading="lazy">
+        </button>
+        <button class="tg-shot" type="button"
+                data-full="../assets/img/lyra-hero.jpg"
+                data-caption="Lyra gameplay: a puzzle platform next to the waterfall.">
+          <img src="../assets/img/lyra-hero.jpg" alt="Lyra gameplay: a puzzle platform next to the waterfall." loading="lazy">
+        </button>
+        <img class="ele-peek" src="../assets/img/char-mochi.png" alt="" aria-hidden="true" loading="lazy">
+      </div>
     </div>
-</div>
   </section>
 </main>
 
@@ -229,6 +280,7 @@
     <div>
       <h5 data-i18n="common.footer_projects">Latest Projects</h5>
       <ul>
+        <li><a href="eleons.html">Eleons</a></li>
         <li><a href="denshattack.html">Denshattack!</a></li>
         <li><a href="lyra.html">Lyra</a></li>
         <li><a href="tumble-up.html">Tumble Up</a></li>
@@ -279,7 +331,7 @@
   </figure>
 </div>
 
-<script src="../js/i18n.js"></script>
-<script src="../js/main.js"></script>
+<script src="../js/i18n.js?v=48"></script>
+<script src="../js/main.js?v=48"></script>
 </body>
 </html>
